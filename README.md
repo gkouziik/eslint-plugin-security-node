@@ -133,6 +133,10 @@ For more information check the documentation file [detect-unhandled-async-errors
 
 For more information check the documentation file [detect-unhandled-event-errors](https://github.com/gkouziik/eslint-plugin-security-node/blob/master/docs/rules/detect-unhandled-event-errors.md)
 
+## Author
+
+Created by [Ioannis Gkouziokas](https://ioannisgkouziokas.com), freelance React Native developer.
+
 ### Changelog
 
 All notable changes to this project will be documented in this file. Dates are displayed in UTC.
